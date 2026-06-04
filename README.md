@@ -1,0 +1,1 @@
+# Informe-sobre-resistencias
